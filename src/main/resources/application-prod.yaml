@@ -1,0 +1,13 @@
+# 운영용. 값은 서버의 환경 변수로 넣는다. 이 파일에 비밀번호를 직접 적지 않는다
+# 주의: example 패키지를 지우기 전에는 운영 DB에 examples 테이블이 없어서 앱이 시작하지 않는다
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+# 운영에서는 API 문서(Swagger)를 닫는다
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false

@@ -1,0 +1,10 @@
+# 공통 설정. 모든 프로필에 적용되고, application-{프로필}.yaml의 값이 더해지거나 덮어쓴다
+spring:
+  application:
+    name: wms-backend
+  profiles:
+    default: local # 프로필을 지정하지 않으면 local. 운영은 SPRING_PROFILES_ACTIVE=prod 로 실행한다
+  jpa:
+    open-in-view: false # DB 연결은 서비스(트랜잭션) 안에서만 쓴다. 지연 로딩은 서비스에서 끝낸다
+    hibernate:
+      ddl-auto: validate # JPA는 테이블을 만들지 않고, 엔티티와 테이블이 다르면 시작을 멈춘다

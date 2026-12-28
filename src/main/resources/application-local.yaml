@@ -1,0 +1,10 @@
+# 내 컴퓨터 개발용. compose.yaml의 DB 값과 같아야 한다
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/wms
+    username: wms
+    password: wms12349   # 로컬 Docker 전용
+  # [운영 전 삭제] 아래 flyway 설정 (flyway부터 locations까지)
+  flyway:
+    # db/example은 로컬 전용이다. example 패키지를 지울 때 이 설정도 지운다
+    locations: classpath:db/migration,classpath:db/example
