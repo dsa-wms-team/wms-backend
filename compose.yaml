@@ -8,7 +8,7 @@ services:
       POSTGRES_PASSWORD: wms12349   # 로컬 전용
       TZ: Asia/Seoul
     ports:
-      - "5432:5432" # 내 컴퓨터:컨테이너. 5432를 이미 쓰고 있으면 왼쪽을 바꾸고 application-local.yaml도 맞춘다
+      - "127.0.0.1:5432:5432" # 내 컴퓨터에서만 접속:컨테이너. 5432를 이미 쓰고 있으면 가운데 값을 바꾸고 application-local.yaml도 맞춘다
     volumes:
       - pgdata:/var/lib/postgresql/data # 컨테이너를 지워도 데이터가 남는다
 volumes:
